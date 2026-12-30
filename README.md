@@ -1,5 +1,7 @@
 # YouTube Channel Dashboard
 
+https://youtube-channel-dashboard-6ay4mk4wknj4w8umueue5g.streamlit.app/
+
 Goal: Find out what kind of videos on the Alex The Analyst
 channel get the most views and engagement.
 
