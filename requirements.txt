@@ -1,1 +1,6 @@
-requirements.txt
+streamlit
+pandas
+plotly
+isodate
+google-api-python-client
+
